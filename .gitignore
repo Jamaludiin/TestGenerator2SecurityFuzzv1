@@ -1,0 +1,41 @@
+.env
+# Generated docs and analysis
+CATEGORY_FEATURES.md
+explained.md
+Comprehensive_Evaluation_Results.md
+IMPLEMENTATION_SUCCESS.md
+IMPROVEMENTS.md
+INDENTATION_FIXES.md
+LLMFuzzTestGen_Evaluation_Results.md
+StudentGradingSystem_Analysis.md
+samplePrompts.md
+sampleresult.md
+styleofresult.md
+doc.md
+FutureFuzzingReq.md
+tooldesignsection.md
+
+# Demos and helper scripts
+final_calculator_demo.py
+simple_calculator_demo.py
+working_demo.py
+fuzzer_demo.py
+RunThisway.md
+improvedVersion.md
+
+# Output/result folders
+FinalResult/
+"ATM 2I"/
+DumpInHere/ATM 2I/
+
+# Design & architecture assets
+architecture.png
+ChatGPT Image Aug 6, 2025, 09_21_51 AM.png
+diagram-export-05-08-2025-18_56_44.png
+diagram-export-05-08-2025-18_56_19.svg
+download (1).png
+download (2).png
+download.png
+image 0.png
+image.png
+Screenshot 2025-08-05 at 6.22.36 PM.png
